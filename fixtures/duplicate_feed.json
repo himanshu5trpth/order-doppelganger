@@ -1,0 +1,54 @@
+{
+  "tenant_id": "hosp-cpoe-01",
+  "subject_id": "synth-patient-601",
+  "policy_version": "order-audit-v1",
+  "feed_current": true,
+  "scope_complete": true,
+  "orders": [
+    {
+      "id": "ORD-1",
+      "event_key": "K100",
+      "code": "LOINC:10839-9",
+      "name": "Troponin I",
+      "author": "dr-lee",
+      "time": "2026-12-10T08:00:00Z",
+      "intent": "initial"
+    },
+    {
+      "id": "ORD-1-REPLAY",
+      "event_key": "K100",
+      "code": "LOINC:10839-9",
+      "name": "Troponin I",
+      "author": "dr-lee",
+      "time": "2026-12-10T08:00:00Z",
+      "intent": "initial"
+    },
+    {
+      "id": "ORD-2",
+      "event_key": "K101",
+      "code": "LOINC:10839-9",
+      "name": "Troponin I",
+      "author": "dr-lee",
+      "time": "2026-12-10T11:00:00Z",
+      "intent": "serial_repeat"
+    },
+    {
+      "id": "ORD-3",
+      "event_key": "K102",
+      "code": "LOINC:24323-8",
+      "name": "CMP",
+      "author": "dr-lee",
+      "time": "2026-12-10T08:05:00Z",
+      "intent": "initial"
+    },
+    {
+      "id": "ORD-4",
+      "event_key": "K103",
+      "code": "LOINC:24323-8",
+      "name": "CMP",
+      "author": "dr-kim",
+      "time": "2026-12-10T08:12:00Z",
+      "intent": "unknown"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "order-doppelganger",
+  "version": "0.1.0",
+  "description": "Order Doppelg\u00e4nger: Same request, or just looks like it?",
+  "author": {
+    "name": "Himanshu Tripathi"
+  },
+  "license": "MIT",
+  "skills": [
+    "./skills/orderdup"
+  ]
+}

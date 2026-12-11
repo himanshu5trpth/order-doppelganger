@@ -1,0 +1,14 @@
+{
+  "name": "order-doppelganger-marketplace",
+  "owner": {
+    "name": "Himanshu Tripathi"
+  },
+  "plugins": [
+    {
+      "name": "order-doppelganger",
+      "source": "./",
+      "description": "Order Doppelg\u00e4nger: Same request, or just looks like it?",
+      "version": "0.1.0"
+    }
+  ]
+}
